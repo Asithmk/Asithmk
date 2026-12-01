@@ -2,20 +2,21 @@
 
 🎓 Information Engineering student at the **Technical University of Munich (TUM)**, based in Heilbronn, Germany.
 
-I'm interested in building practical technology solutions at the intersection of software engineering, data and business:
+I enjoy building practical technology solutions at the intersection of software engineering, data analytics and business.
 
+**Areas of interest:**
 - Cloud Computing & IT Infrastructure
 - Data Engineering & Business Intelligence
-- Python, Java & SQL
-- Databases and Data Processing
+- Machine Learning & Artificial Intelligence
+- Database Systems & Data Processing
 - Digital Transformation & Automation
-- Artificial Intelligence
 
 ## 🛠️ Technical Skills
 
 - **Programming:** Python, Java
 - **Data Analysis:** Pandas, Excel, CSV, Data Cleaning, ETL
 - **Databases:** SQL, MySQL, SQLite
+- **Machine Learning:** Scikit-learn, Classification, Model Evaluation
 - **Cloud:** Huawei Cloud, AWS Fundamentals
 - **Development & Automation:** Git, GitHub, GitHub Actions, Unit Testing
 - **Data Visualisation:** Streamlit, Plotly
@@ -34,40 +35,75 @@ An interactive analytics dashboard built using 500 synthetic purchase orders to 
 - Inventory monitoring and reorder alerts
 - Data quality checks and SQL-based analysis
 
-🌐 **[Live Demo](https://asithmk-automotive-supply-chain-analytics-app-xrlxvb.streamlit.app/)**  
-💻 **[View Source Code](https://github.com/Asithmk/automotive-supply-chain-analytics)**
+🌐 [**Live Demo**](https://asithmk-automotive-supply-chain-analytics-app-xrlxvb.streamlit.app/)  
+💻 [**Source Code**](https://github.com/Asithmk/automotive-supply-chain-analytics)
 
-### 2. Cloud Deployment Automation Demo
+### 2. Customer Churn Prediction & Analytics Platform
+
+**Python | Pandas | Scikit-learn | Streamlit | SQLite | Plotly**
+
+An end-to-end machine learning project using the public IBM Telco Customer Churn dataset to analyse customer behaviour and predict potential churn.
+
+- Cleaned and prepared over 7,000 customer records
+- Compared Logistic Regression and Random Forest models
+- Achieved **83.51% ROC-AUC** with the selected Logistic Regression model
+- Evaluated performance using precision, recall, F1-score and confusion matrices
+- Explored model coefficients to understand churn-related patterns
+- Built an interactive Streamlit dashboard with individual predictions and SQLite prediction history
+
+💻 [**Source Code**](https://github.com/Asithmk/customer-churn-prediction)
+
+### 3. Cloud Deployment Automation Demo
 
 **Python | GitHub Actions | Unit Testing**
 
-A Python-based service with automated unit tests and a GitHub Actions CI pipeline.
+A Python-based service demonstrating automated testing and continuous integration.
 
-💻 [View Source Code](https://github.com/Asithmk/cloud-deployment-automation-demo)
+- Automated unit tests
+- GitHub Actions CI workflow
+- Structured Python application development
 
-### 3. Student Data ETL Pipeline
+💻 [**Source Code**](https://github.com/Asithmk/cloud-deployment-automation-demo)
+
+### 4. Student Data ETL Pipeline
 
 **Python | Pandas | Excel | MySQL**
 
 A data processing pipeline for cleaning, validating and transforming student data before exporting it to CSV and integrating it into MySQL.
 
-### 4. MazeRunner – 2D Game
+💻 [**Source Code**](https://github.com/Asithmk/EXCEL--PYTHON--SQL)
+
+### 5. Startup Programme Operations Toolkit
+
+**Excel | Data Management | Business Analytics**
+
+An Excel-based toolkit using fictional sample data to support startup programme operations.
+
+- Application and participant tracking
+- Workshop and follow-up management
+- Programme KPI monitoring
+
+💻 [**Source Code**](https://github.com/Asithmk/startup-program-operations-toolkit)
+
+### 6. MazeRunner – 2D Game
 
 **Java | LibGDX**
 
 A university software project featuring 2D game mechanics, custom logic, particle effects and JSON parsing.
 
+💻 [**Source Code**](https://github.com/Asithmk/Maze-Runner-Game-Java-University-Project-Technical-University-of-Munich-Grade-1.0)
+
 ## 🎓 Education
 
 **B.Sc. Information Engineering**  
 Technical University of Munich (TUM)  
-Heilbronn, Germany | 10/2025 – Present
+Heilbronn, Germany | October 2025 – September 2028 (Expected)
 
 ## 🤝 Connect With Me
 
 - **LinkedIn:** [linkedin.com/in/asithgayasha](https://www.linkedin.com/in/asithgayasha/)
 - **GitHub:** [@Asithmk](https://github.com/Asithmk)
-- **Email:** Asith.mk2004@gmail.com
+- **Email:** [Asith.mk2004@gmail.com](mailto:Asith.mk2004@gmail.com)
 
 ---
 
