@@ -24,7 +24,22 @@ I enjoy building practical technology solutions at the intersection of software 
 
 ## 🚀 Featured Projects
 
-### 1. Automotive Supply Chain Analytics Dashboard
+### 1. ShopFloor AI Request Copilot
+
+**Python | Groq LLM | Streamlit | SQLite | Pandas | Pytest**
+
+An independent AI-assisted manufacturing IT request management prototype that analyses incoming Shop Floor IT requests, structures requirements and recommends priorities and responsible teams.
+
+- LLM-powered request classification and priority recommendations
+- Structured requirements extraction and missing-information detection
+- Similarity-based duplicate request detection
+- Human-in-the-loop review and approval workflow
+- Persistent request and review audit history using SQLite
+- CSV reporting and automated tests with Pytest
+
+💻 [**Source Code**](https://github.com/Asithmk/shopfloor-ai-request-copilot)
+
+### 2. Automotive Supply Chain Analytics Dashboard
 
 **Python | Pandas | SQL | SQLite | Streamlit | Plotly**
 
@@ -38,7 +53,7 @@ An interactive analytics dashboard built using 500 synthetic purchase orders to 
 🌐 [**Live Demo**](https://asithmk-automotive-supply-chain-analytics-app-xrlxvb.streamlit.app/)  
 💻 [**Source Code**](https://github.com/Asithmk/automotive-supply-chain-analytics)
 
-### 2. Customer Churn Prediction & Analytics Platform
+### 3. Customer Churn Prediction & Analytics Platform
 
 **Python | Pandas | Scikit-learn | Streamlit | SQLite | Plotly**
 
@@ -53,7 +68,7 @@ An end-to-end machine learning project using the public IBM Telco Customer Churn
 
 💻 [**Source Code**](https://github.com/Asithmk/customer-churn-prediction)
 
-### 3. Cloud Deployment Automation Demo
+### 4. Cloud Deployment Automation Demo
 
 **Python | GitHub Actions | Unit Testing**
 
@@ -65,7 +80,7 @@ A Python-based service demonstrating automated testing and continuous integratio
 
 💻 [**Source Code**](https://github.com/Asithmk/cloud-deployment-automation-demo)
 
-### 4. Student Data ETL Pipeline
+### 5. Student Data ETL Pipeline
 
 **Python | Pandas | Excel | MySQL**
 
@@ -73,7 +88,7 @@ A data processing pipeline for cleaning, validating and transforming student dat
 
 💻 [**Source Code**](https://github.com/Asithmk/EXCEL--PYTHON--SQL)
 
-### 5. Startup Programme Operations Toolkit
+### 6. Startup Programme Operations Toolkit
 
 **Excel | Data Management | Business Analytics**
 
@@ -85,7 +100,7 @@ An Excel-based toolkit using fictional sample data to support startup programme 
 
 💻 [**Source Code**](https://github.com/Asithmk/startup-program-operations-toolkit)
 
-### 6. MazeRunner – 2D Game
+### 7. MazeRunner – 2D Game
 
 **Java | LibGDX**
 
