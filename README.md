@@ -13,14 +13,15 @@ I enjoy building practical technology solutions at the intersection of software 
 
 ## 🛠️ Technical Skills
 
-- **Programming:** Python, Java
+- **Programming:** Python, Java, Bash
+- **Linux & Cybersecurity:** Linux System Administration, Ubuntu Server, SSH Hardening, UFW Firewall, Security Auditing
 - **Data Analysis:** Pandas, Excel, CSV, Data Cleaning, ETL
 - **Databases:** SQL, MySQL, SQLite
 - **Machine Learning:** Scikit-learn, Classification, Model Evaluation
 - **Cloud:** Huawei Cloud, AWS Fundamentals
 - **Development & Automation:** Git, GitHub, GitHub Actions, Unit Testing
 - **Data Visualisation:** Streamlit, Plotly
-- **IT & Networking:** TCP/IP, SSH, Network Troubleshooting, Wireshark
+- **IT & Networking:** TCP/IP, Network Troubleshooting, Wireshark
 
 ## 🚀 Featured Projects
 
@@ -39,7 +40,20 @@ An independent AI-assisted manufacturing IT request management prototype that an
 
 💻 [**Source Code**](https://github.com/Asithmk/shopfloor-ai-request-copilot)
 
-### 2. Automotive Supply Chain Analytics Dashboard
+### 2. Linux Server Security Hardening & Audit
+
+**Bash | Linux | Ubuntu Server | OpenSSH | UFW | Git**
+
+A hands-on Linux security project involving server configuration, SSH hardening, firewall restrictions and automated security auditing.
+
+- Hardened SSH authentication by disabling password-based login and direct root access.
+- Configured UFW firewall policies to restrict incoming connections.
+- Developed a Bash script to audit SSH settings, firewall rules, listening services, user privileges and authentication logs.
+- Validated the configuration with 11 passing security checks, zero warnings and zero failures in the tested environment.
+
+💻 [Source Code](https://github.com/Asithmk/linux-server-security-audit)
+
+### 3. Automotive Supply Chain Analytics Dashboard
 
 **Python | Pandas | SQL | SQLite | Streamlit | Plotly**
 
@@ -53,7 +67,7 @@ An interactive analytics dashboard built using 500 synthetic purchase orders to 
 🌐 [**Live Demo**](https://asithmk-automotive-supply-chain-analytics-app-xrlxvb.streamlit.app/)  
 💻 [**Source Code**](https://github.com/Asithmk/automotive-supply-chain-analytics)
 
-### 3. Customer Churn Prediction & Analytics Platform
+### 4. Customer Churn Prediction & Analytics Platform
 
 **Python | Pandas | Scikit-learn | Streamlit | SQLite | Plotly**
 
@@ -68,7 +82,7 @@ An end-to-end machine learning project using the public IBM Telco Customer Churn
 
 💻 [**Source Code**](https://github.com/Asithmk/customer-churn-prediction)
 
-### 4. Cloud Deployment Automation Demo
+### 5. Cloud Deployment Automation Demo
 
 **Python | GitHub Actions | Unit Testing**
 
@@ -80,7 +94,7 @@ A Python-based service demonstrating automated testing and continuous integratio
 
 💻 [**Source Code**](https://github.com/Asithmk/cloud-deployment-automation-demo)
 
-### 5. Student Data ETL Pipeline
+### 6. Student Data ETL Pipeline
 
 **Python | Pandas | Excel | MySQL**
 
@@ -88,7 +102,7 @@ A data processing pipeline for cleaning, validating and transforming student dat
 
 💻 [**Source Code**](https://github.com/Asithmk/EXCEL--PYTHON--SQL)
 
-### 6. Startup Programme Operations Toolkit
+### 7. Startup Programme Operations Toolkit
 
 **Excel | Data Management | Business Analytics**
 
@@ -100,7 +114,7 @@ An Excel-based toolkit using fictional sample data to support startup programme 
 
 💻 [**Source Code**](https://github.com/Asithmk/startup-program-operations-toolkit)
 
-### 7. MazeRunner – 2D Game
+### 8. MazeRunner – 2D Game
 
 **Java | LibGDX**
 
