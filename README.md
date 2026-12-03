@@ -155,14 +155,6 @@ A university software project featuring 2D game mechanics, custom logic, particl
 Technical University of Munich (TUM)  
 Heilbronn, Germany | October 2025 – September 2028 (Expected)
 
-Relevant coursework:
-
-- Data Structures & Algorithms
-- Java Programming
-- Databases
-- Discrete Mathematics
-- Linear Algebra
-
 ## 📜 Certifications & Additional Learning
 
 - AWS Architecting Solutions
@@ -174,7 +166,6 @@ Relevant coursework:
 
 - **LinkedIn:** [linkedin.com/in/asithgayasha](https://www.linkedin.com/in/asithgayasha/)
 - **GitHub:** [@Asithmk](https://github.com/Asithmk)
-- **Email:** Asith.mk2004@gmail.com
 
 Always interested in learning, building practical solutions and exploring new technologies.
 
