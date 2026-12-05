@@ -68,7 +68,7 @@ A hands-on Linux security project involving server configuration, SSH hardening,
 - Developed a Bash script to audit SSH settings, firewall rules, listening services, user privileges and authentication logs.
 - Validated the configuration with 11 passing security checks, zero warnings and zero failures in the tested environment.
 
-💻 **Source Code:** [linux-server-security-audit](https://github.com/Asithmk/linux-server-security-audit)
+💻 **[GitHub Repository](https://github.com/Asithmk/linux-server-security-audit)**
 
 ### 2. Linux Infrastructure Health Monitor
 
@@ -86,9 +86,9 @@ A Python-based infrastructure monitoring tool that collects system resource metr
 - Achieved 100% local statement coverage across 109 passing automated tests.
 - Configured GitHub Actions CI with automated testing and Linux application runtime validation on Ubuntu.
 
-**Project validation:** Developed and tested locally on macOS, with Linux runtime smoke testing through GitHub Actions on Ubuntu.
+**Validation:** Developed and tested locally on macOS, with Linux runtime smoke testing through GitHub Actions on Ubuntu.
 
-💻 **Source Code:** [linux-infrastructure-health-monitor](https://github.com/Asithmk/linux-infrastructure-health-monitor)
+💻 **[GitHub Repository](https://github.com/Asithmk/linux-infrastructure-health-monitor)**
 
 ### 3. ShopFloor AI Request Copilot
 
@@ -103,7 +103,7 @@ An independent AI-assisted manufacturing IT request management prototype that an
 - Persistent request and review audit history using SQLite.
 - CSV reporting and automated tests with Pytest.
 
-💻 **Source Code:** [shopfloor-ai-request-copilot](https://github.com/Asithmk/shopfloor-ai-request-copilot)
+💻 **[GitHub Repository](https://github.com/Asithmk/shopfloor-ai-request-copilot)**
 
 ### 4. Automotive Supply Chain Analytics Dashboard
 
@@ -116,9 +116,9 @@ An interactive analytics dashboard built using 500 synthetic purchase orders to 
 - Inventory monitoring and reorder alerts.
 - Data quality checks and SQL-based analysis.
 
-🌐 **Live Demo**
+🌐 **[Live Demo](https://asithmk-automotive-supply-chain-analytics-app-xrlxvb.streamlit.app/)**
 
-💻 **Source Code:** [automotive-supply-chain-analytics](https://github.com/Asithmk/automotive-supply-chain-analytics)
+💻 **[GitHub Repository](https://github.com/Asithmk/automotive-supply-chain-analytics)**
 
 ### 5. Customer Churn Prediction & Analytics Platform
 
@@ -133,19 +133,17 @@ An end-to-end machine learning project using the public IBM Telco Customer Churn
 - Explored model coefficients to understand churn-related patterns.
 - Built an interactive Streamlit dashboard with individual predictions and SQLite prediction history.
 
-💻 **Source Code:** [customer-churn-prediction](https://github.com/Asithmk/customer-churn-prediction)
+💻 **[GitHub Repository](https://github.com/Asithmk/customer-churn-prediction)**
 
-### 6. Cloud Deployment Automation Demo
+### 6. MazeRunner – 2D Game
 
-**Python | GitHub Actions | Unit Testing**
+**Java | LibGDX**
 
-A Python-based service demonstrating automated testing and continuous integration.
+A university software project featuring 2D game mechanics, custom logic, particle effects and JSON parsing.
 
-- Automated unit tests.
-- GitHub Actions CI workflow.
-- Structured Python application development.
+🏆 **University project grade: 1.0**
 
-💻 **Source Code:** [cloud-deployment-automation-demo](https://github.com/Asithmk/cloud-deployment-automation-demo)
+💻 **[GitHub Repository](https://github.com/Asithmk/Maze-Runner-Game-Java-University-Project-Technical-University-of-Munich-Grade-1.0)**
 
 ### 7. Student Data ETL Pipeline
 
@@ -157,7 +155,7 @@ A data processing pipeline for cleaning, validating and transforming student dat
 - Excel and CSV data processing.
 - Structured database integration with MySQL.
 
-💻 **Source Code**
+💻 **[GitHub Repository](https://github.com/Asithmk/EXCEL--PYTHON--SQL)**
 
 ### 8. Startup Programme Operations Toolkit
 
@@ -169,17 +167,19 @@ An Excel-based toolkit using fictional sample data to support startup programme 
 - Workshop and follow-up management.
 - Programme KPI monitoring.
 
-💻 **Source Code**
+💻 **[GitHub Repository](https://github.com/Asithmk/startup-program-operations-toolkit)**
 
-### 9. MazeRunner – 2D Game
+### 9. Cloud Deployment Automation Demo
 
-**Java | LibGDX**
+**Python | GitHub Actions | Unit Testing**
 
-A university software project featuring 2D game mechanics, custom logic, particle effects and JSON parsing.
+A Python-based service demonstrating automated testing and continuous integration.
 
-🏆 **University project grade: 1.0**
+- Automated unit tests.
+- GitHub Actions CI workflow.
+- Structured Python application development.
 
-💻 **Source Code:** [Maze-Runner-Game-Java-University-Project-Technical-University-of-Munich-Grade-1.0](https://github.com/Asithmk/Maze-Runner-Game-Java-University-Project-Technical-University-of-Munich-Grade-1.0)
+💻 **[GitHub Repository](https://github.com/Asithmk/cloud-deployment-automation-demo)**
 
 ## 🎓 Education
 
