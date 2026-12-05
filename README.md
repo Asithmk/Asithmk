@@ -10,6 +10,7 @@ My interests include developing software applications, automating technical work
 
 - Cybersecurity & Linux System Administration
 - Cloud Computing & IT Infrastructure
+- Software Engineering & Test Automation
 - Data Engineering & Business Intelligence
 - Machine Learning & Artificial Intelligence
 - Database Systems & Data Processing
@@ -17,30 +18,38 @@ My interests include developing software applications, automating technical work
 
 ## 🛠️ Technical Skills
 
-- **Programming:** Python, Java, Bash
-- **Linux & Cybersecurity:** Linux System Administration, Ubuntu Server, SSH Hardening, UFW Firewall, Security Auditing
-- **Data Analysis:** Pandas, Excel, CSV, Data Cleaning, ETL
-- **Databases:** SQL, MySQL, SQLite
-- **Machine Learning:** Scikit-learn, Classification, Model Evaluation
-- **Cloud:** Huawei Cloud, AWS Fundamentals
-- **Development & Automation:** Git, GitHub, GitHub Actions, Unit Testing, Pytest
-- **Data Visualisation:** Streamlit, Plotly
-- **IT & Networking:** TCP/IP, Network Troubleshooting, Wireshark
+**Programming:** Python, Java, Bash
+
+**Linux & Cybersecurity:** Linux System Administration, Ubuntu Server, SSH Hardening, UFW Firewall, Security Auditing
+
+**Data Analysis:** Pandas, Excel, CSV, Data Cleaning, ETL
+
+**Databases:** SQL, MySQL, SQLite
+
+**Machine Learning:** Scikit-learn, Classification, Model Evaluation
+
+**Cloud:** Huawei Cloud, AWS Fundamentals
+
+**Development & Automation:** Git, GitHub, GitHub Actions, Unit Testing, Pytest
+
+**Data Visualisation:** Streamlit, Plotly
+
+**IT & Networking:** TCP/IP, Network Troubleshooting, Wireshark
 
 ## 💼 Professional Experience
 
-**Huawei Technologies – Enterprise Business Group**
+### Huawei Technologies – Enterprise Business Group
 
-*IT Intern | Sri Lanka | September 2024 – March 2025*
+**IT Intern | Sri Lanka | September 2024 – March 2025**
 
 - Gained practical exposure to enterprise IT environments and infrastructure.
 - Supported network configuration and troubleshooting activities.
 - Worked with Huawei Cloud setup and integration.
 - Assisted with IT operations and technical documentation.
 
-**Dialog Axiata PLC – Digital Platforms Strategy & Implementation**
+### Dialog Axiata PLC – Digital Platforms Strategy & Implementation
 
-*Intern | Sri Lanka | March – April 2026*
+**Intern | Sri Lanka | March – April 2026**
 
 - Researched international digital platforms, including WeChat and Alipay.
 - Analysed technology trends, business models, pricing and customer requirements.
@@ -59,9 +68,29 @@ A hands-on Linux security project involving server configuration, SSH hardening,
 - Developed a Bash script to audit SSH settings, firewall rules, listening services, user privileges and authentication logs.
 - Validated the configuration with 11 passing security checks, zero warnings and zero failures in the tested environment.
 
-💻 [Source Code](https://github.com/Asithmk/linux-server-security-audit)
+💻 **Source Code:** [linux-server-security-audit](https://github.com/Asithmk/linux-server-security-audit)
 
-### 2. ShopFloor AI Request Copilot
+### 2. Linux Infrastructure Health Monitor
+
+**Python | Linux | psutil | PyYAML | Pytest | GitHub Actions**
+
+A Python-based infrastructure monitoring tool that collects system resource metrics, checks TCP connectivity, monitors running processes and generates structured JSON health reports.
+
+- Monitors CPU, memory and disk usage using psutil.
+- Checks TCP connectivity and measures connection latency.
+- Monitors configured process names and reports their process IDs.
+- Evaluates infrastructure health using configurable warning and critical thresholds.
+- Implements YAML configuration validation and centralized application logging.
+- Generates timestamped JSON health reports.
+- Includes a controlled command-execution utility with argument validation and timeouts.
+- Achieved 100% local statement coverage across 109 passing automated tests.
+- Configured GitHub Actions CI with automated testing and Linux application runtime validation on Ubuntu.
+
+**Project validation:** Developed and tested locally on macOS, with Linux runtime smoke testing through GitHub Actions on Ubuntu.
+
+💻 **Source Code:** [linux-infrastructure-health-monitor](https://github.com/Asithmk/linux-infrastructure-health-monitor)
+
+### 3. ShopFloor AI Request Copilot
 
 **Python | Groq LLM | Streamlit | SQLite | Pandas | Pytest**
 
@@ -74,9 +103,9 @@ An independent AI-assisted manufacturing IT request management prototype that an
 - Persistent request and review audit history using SQLite.
 - CSV reporting and automated tests with Pytest.
 
-💻 [Source Code](https://github.com/Asithmk/shopfloor-ai-request-copilot)
+💻 **Source Code:** [shopfloor-ai-request-copilot](https://github.com/Asithmk/shopfloor-ai-request-copilot)
 
-### 3. Automotive Supply Chain Analytics Dashboard
+### 4. Automotive Supply Chain Analytics Dashboard
 
 **Python | Pandas | SQL | SQLite | Streamlit | Plotly**
 
@@ -87,11 +116,11 @@ An interactive analytics dashboard built using 500 synthetic purchase orders to 
 - Inventory monitoring and reorder alerts.
 - Data quality checks and SQL-based analysis.
 
-🌐 [Live Demo](https://asithmk-automotive-supply-chain-analytics-app-xrlxvb.streamlit.app/)
+🌐 **Live Demo**
 
-💻 [Source Code](https://github.com/Asithmk/automotive-supply-chain-analytics)
+💻 **Source Code:** [automotive-supply-chain-analytics](https://github.com/Asithmk/automotive-supply-chain-analytics)
 
-### 4. Customer Churn Prediction & Analytics Platform
+### 5. Customer Churn Prediction & Analytics Platform
 
 **Python | Pandas | Scikit-learn | Streamlit | SQLite | Plotly**
 
@@ -104,9 +133,9 @@ An end-to-end machine learning project using the public IBM Telco Customer Churn
 - Explored model coefficients to understand churn-related patterns.
 - Built an interactive Streamlit dashboard with individual predictions and SQLite prediction history.
 
-💻 [Source Code](https://github.com/Asithmk/customer-churn-prediction)
+💻 **Source Code:** [customer-churn-prediction](https://github.com/Asithmk/customer-churn-prediction)
 
-### 5. Cloud Deployment Automation Demo
+### 6. Cloud Deployment Automation Demo
 
 **Python | GitHub Actions | Unit Testing**
 
@@ -116,17 +145,21 @@ A Python-based service demonstrating automated testing and continuous integratio
 - GitHub Actions CI workflow.
 - Structured Python application development.
 
-💻 [Source Code](https://github.com/Asithmk/cloud-deployment-automation-demo)
+💻 **Source Code:** [cloud-deployment-automation-demo](https://github.com/Asithmk/cloud-deployment-automation-demo)
 
-### 6. Student Data ETL Pipeline
+### 7. Student Data ETL Pipeline
 
 **Python | Pandas | Excel | MySQL**
 
 A data processing pipeline for cleaning, validating and transforming student data before exporting it to CSV and integrating it into MySQL.
 
-💻 [Source Code](https://github.com/Asithmk/EXCEL--PYTHON--SQL)
+- Data cleaning and transformation using Pandas.
+- Excel and CSV data processing.
+- Structured database integration with MySQL.
 
-### 7. Startup Programme Operations Toolkit
+💻 **Source Code**
+
+### 8. Startup Programme Operations Toolkit
 
 **Excel | Data Management | Business Analytics**
 
@@ -136,23 +169,23 @@ An Excel-based toolkit using fictional sample data to support startup programme 
 - Workshop and follow-up management.
 - Programme KPI monitoring.
 
-💻 [Source Code](https://github.com/Asithmk/startup-program-operations-toolkit)
+💻 **Source Code**
 
-### 8. MazeRunner – 2D Game
+### 9. MazeRunner – 2D Game
 
 **Java | LibGDX**
 
 A university software project featuring 2D game mechanics, custom logic, particle effects and JSON parsing.
 
-🏆 University project grade: 1.0
+🏆 **University project grade: 1.0**
 
-💻 [Source Code](https://github.com/Asithmk/Maze-Runner-Game-Java-University-Project-Technical-University-of-Munich-Grade-1.0)
+💻 **Source Code:** [Maze-Runner-Game-Java-University-Project-Technical-University-of-Munich-Grade-1.0](https://github.com/Asithmk/Maze-Runner-Game-Java-University-Project-Technical-University-of-Munich-Grade-1.0)
 
 ## 🎓 Education
 
-**B.Sc. Information Engineering**
+### B.Sc. Information Engineering
 
-Technical University of Munich (TUM)  
+**Technical University of Munich (TUM)**  
 Heilbronn, Germany | October 2025 – September 2028 (Expected)
 
 ## 📜 Certifications & Additional Learning
